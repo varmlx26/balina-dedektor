@@ -1,9 +1,9 @@
-Adres teshisi - 2026-12-26T22:20:56Z
+Adres teshisi - 2026-12-27T01:48:47Z
 
 ERISIM:
   ACIK         Bitget futures (mevcut)    {"code":"00000","msg":"success","requestTime":1798
   ENGELLI(451) Binance futures           
   HTTP 403     Bybit                     
-  ACIK         MEXC futures               {"success":true,"code":0,"data":1798323657288}
-  ACIK         KuCoin futures             {"code":"200000","data":1798323657636}
-  ACIK         OKX                        {"code":"0","data":[{"ts":"1798323657819"}],"msg":
+  ACIK         MEXC futures               {"success":true,"code":0,"data":1798336128602}
+  ACIK         KuCoin futures             {"code":"200000","data":1798336128826}
+  ACIK         OKX                        {"code":"0","data":[{"ts":"1798336129007"}],"msg":
